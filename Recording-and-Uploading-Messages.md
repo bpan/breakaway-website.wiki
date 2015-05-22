@@ -1,3 +1,3 @@
-# Recorder setup
+###  Recorder setup
 
-# Editing with GarageBand
+### Editing with GarageBand
